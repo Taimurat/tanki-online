@@ -1,7 +1,7 @@
 package com.tanksonline.server.world;
 
 public final class WorldConfig {
-    public int maxPlayers() { return 2; }
+    public int maxPlayers() { return 8; }
 
     public int worldWidth() { return 1200; }
     public int worldHeight() { return 800; }

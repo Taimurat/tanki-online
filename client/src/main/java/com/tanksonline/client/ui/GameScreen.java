@@ -78,7 +78,7 @@ public final class GameScreen extends BorderPane {
         double pad = 6.0;
         p.setPadding(new Insets(pad));
 
-        double max = 8192.0; // можно 4096.0 если всё еще будут проблемы на GPU
+        double max = 8192.0;
 
         var w = Bindings.min(max, Bindings.max(1.0, p.widthProperty().subtract(pad * 2)));
         var h = Bindings.min(max, Bindings.max(1.0, p.heightProperty().subtract(pad * 2)));
